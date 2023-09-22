@@ -1,5 +1,5 @@
 # Introduction
-This is a project.
+This project is a continuation of the development of a bank account management system due to a lack of strategy. New features will be developed and the web application will be deployed into a UAT to allow testing before releasing to production. 
 
 # Constraints
 
