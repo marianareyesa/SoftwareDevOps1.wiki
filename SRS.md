@@ -21,7 +21,19 @@ This is a university project simulating a banking system. It was developed with 
 
 # General System Description
 ## System
+The Banking System software requires the implementation of:
+* Frontend: what users see and interact with
+* Backend: logic behind frontend, including required databases
+* Infrastructure: deploying in Azure
+
+It will have 3 main deploying environments:
+* Development: for Azure
+* Local: on computer (locally)
+* UAT: for user acceptance testing
+
 ## System architecture design
+
+
 ## Release Strategy & Environments Design
 
 # Functional Requirements
