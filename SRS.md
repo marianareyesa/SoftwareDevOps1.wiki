@@ -70,6 +70,10 @@ Additionally, keeping all the dependencies up to date, debugging the system, and
 
 # Software Modeling
 ## Use Case & Sequential Model
+| Use Case Name | Register User|
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
 ## Class model
 ## Database Modeling
 
