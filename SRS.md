@@ -54,9 +54,19 @@ The infrastructure will be used for the Azure deployment. The `.yml` file will b
 * DB required for storing information about banking clients. 
 
 # Interface Requirements
+* User can navigate either to Skull or Accounts from the home page by just clicking a redirecting button. The same works for the Skull and Accounts page where the user can go back to the home page by just clicking a button. 
+* Main interface: User can add bank accounts. When doing so, database will be updated with the new information. 
 
 # Non-functional Requirements
 ## System Maintenance & Support
+Keeping the following aspects updated will yield a better Banking System:
+* Security
+* Availability
+* Reliability
+* Recoverability
+* Business continuity
+
+Additionally, keeping all the dependencies up to date, debugging the system, and upgrading based on Application Insights is crucial.
 
 # Software Modeling
 ## Use Case & Sequential Model
