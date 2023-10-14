@@ -2,6 +2,14 @@
 ## Purpose
 This project is a continuation of the development of a bank account management system that has been lacking several implementations. New features will be developed and the web application will be deployed into a UAT to allow testing before releasing to production. 
 
+## New features and capabilities
+* Adding a home page when entering the `root url`.
+* Allow users to add a new field into the Bank Accounts data, `country`, when creating a new account. 
+* Write Unit Tests and Functional Tests for the backend API code.
+* Set Git-hub flow as the branch-based workflow strategy.
+* Use Azure Application Insights to enable monitoring of the application.
+* Deploy the User Acceptance Testing (UAT) environment to mimic the production environment and will be used to test the application before releasing it.
+
 ## Audience
 This is a university project simulating a banking system. It was developed with the professor as a guide and the class acted as a collaborating team. 
 
