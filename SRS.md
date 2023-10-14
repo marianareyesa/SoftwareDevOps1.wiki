@@ -46,6 +46,12 @@ The infrastructure will be used for the Azure deployment. The `.yml` file will b
 `Github` will be a crucial tool for the deploying of development and UAT environments. A github workflow will be designed for each repository (frontend, backend, and infrastructure) with all the secrets and variables defined in the `.yml` files of each. Since all changes will be done in VSCode, they have to be committed and pushed to trigger the workflows and make sure everything is working properly. It is the glue between local code and Azure. 
 
 # Functional Requirements
+* Dependencies requirements: Git, Node.js, Python, Flask, SQLAlchemy, SQLLite, Visual Studio Code, GitHub, Azure subscription, and Azure Service Principal
+* New feature requirements: creating branching and release strategy.
+* Configured and deployed github workflow for unification. 
+* Deployed app to the cloud with development environment. 
+* Creating unit and functional testing for the UAT environment.
+* DB required for storing information about banking clients. 
 
 # Interface Requirements
 
