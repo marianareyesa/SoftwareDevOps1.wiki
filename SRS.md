@@ -1,5 +1,9 @@
 # Introduction
-This project is a continuation of the development of a bank account management system due to a lack of strategy. New features will be developed and the web application will be deployed into a UAT to allow testing before releasing to production. 
+## Purpose
+This project is a continuation of the development of a bank account management system that has been lacking several implementations. New features will be developed and the web application will be deployed into a UAT to allow testing before releasing to production. 
+
+## Audience
+This is a university project simulating a banking system. It was developed with the professor as a guide and the class acted as a collaborating team. 
 
 # Constraints
 
