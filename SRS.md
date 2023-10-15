@@ -34,16 +34,22 @@ It will have 3 main deploying environments:
 ## System architecture design
 
 ### Frontend
-The frontend will have a `.yml` file for deploying both development and UAT environments. Additionally, it will contain `launch.json` and `tasks.json` for local deployment. It will also have source code mainly written in Vue.js where all the web app's visuals will be applied. The `index.js` will specify the possible routes, connecting them to their corresponding componenets. The `.env` of three environments will be present in this section specifying: `NODE_ENV`, `VUE_APP_ROUTE_URL`, and `VUE_APP_ENV_VAR_FILLE_NAME`.
+The frontend will have a `.yml` file for deploying both development and UAT environments. Additionally, it will contain `launch.json` and `tasks.json` for local deployment. It will also have source code mainly written in Vue.js where all the web app's visuals will be applied. The `index.js` will specify the possible routes, connecting them to their corresponding componenets. The `.env` of three environments will be present in this section specifying: `NODE_ENV`, `VUE_APP_ROUTE_URL`, and `VUE_APP_ENV_VAR_FILLE_NAME`. 
+
+The new features developed for the frontend include a home page when entering the root url and creating a new field in the Accounts section, country, for user to enter the country of their bank account. 
 
 ### Backend
-The backend will have a `.yml` file for deploying both development and UAT environments. Additionally, it will contain `launch.json` for local deployment. It contains the code and logic for backend api written mostly in Python. The `init` file in this section will be crucial to determining the type of deploying environment as well as creating the database. The `function tests` and `unit tests` will be specified and implemented along with the configuration for the environments (such as defining variables for debugging).
+The backend will have a `.yml` file for deploying both development and UAT environments. Additionally, it will contain `launch.json` for local deployment. It contains the code and logic for backend api written mostly in Python. The `init` file in this section will be crucial to determining the type of deploying environment as well as creating the database for the bank accounts. The `function tests` and `unit tests` will be specified and implemented along with the configuration for the environments (such as defining variables for debugging).
 
 ### Infrastructure
 The infrastructure will be used for the Azure deployment. The `.yml` file will be used for development and UAT specifications. All the parameters for both environments will be defined along with the location for the Azure hosting. 
 
+As an Azure addition, Application Insights and Azure Monitor will be added. They will be defined in the parameters for both `dev` and `uat` and their functionality will be defined throughout main.bicep. After successful deployment, these features will be visible in the Azure Portal and monitoring as well as application insights will be available for the banking web app. 
+
 ## Release Strategy & Environments Design
-`Github` will be a crucial tool for the deploying of development and UAT environments. A github workflow will be designed for each repository (frontend, backend, and infrastructure) with all the secrets and variables defined in the `.yml` files of each. Since all changes will be done in VSCode, they have to be committed and pushed to trigger the workflows and make sure everything is working properly. It is the glue between local code and Azure. 
+`Github` will be a crucial tool for the deploying of development and UAT environments. A github workflow will be designed for each repository (frontend, backend, and infrastructure) with all the secrets and variables defined in the `.yml` files of each. Since all changes will be done in VSCode, they have to be committed and pushed to trigger the workflows and make sure everything is working properly. It is the glue between local code and Azure. The `var` and `secrets` will be defined in github secrets and variables. 
+
+Additionally, part of the strategy is creating branching protection rules to the workflow of each repository. This is done to have more control over the pull requests. 
 
 # Functional Requirements
 * Dependencies requirements: Git, Node.js, Python, Flask, SQLAlchemy, SQLLite, Visual Studio Code, GitHub, Azure subscription, and Azure Service Principal
