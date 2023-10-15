@@ -75,6 +75,7 @@ Additionally, keeping all the dependencies up to date, debugging the system, and
 | --- | --- |
 | Summary | Bank API that allows users to add a bank account with their name, currency, and country as well as delete one. |
 | Basic Flow | 1. The user starts in the home page 2. The user presses the Accounts button and is redirected to the Accounts page. 3. The user is able to click on add account. 4. The user is asked to provide name, currency, and country. 5. Account is successfully created and updated in the database. 6. If user wants to delete account just press the `delete account` button. 7. User can navigate back to home page by pressing the button `home`|
+| Alternative Flows | 2. If the user does not navigate to Accounts, the user can press the Skull button and they will be redirected to that page. 3. The user can see the skull page and look at information about the db. 7. The user can navigate back to home page by pressing the button `home`|
 
 ## Class model
 ## Database Modeling
