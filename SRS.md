@@ -81,3 +81,4 @@ Additionally, keeping all the dependencies up to date, debugging the system, and
 
 # SQA Requirements
 ## Test Plan
+* **Description**: Several tests will be performed while building the BE to make sure the web app is working properly. There will be functional and unit tests to ensure quality. Functional tests are perfomed to ensure overall functionality over business requirements while the unit tests are performed on a single element of the web application to make sure it is working as expected. 
