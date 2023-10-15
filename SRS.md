@@ -79,8 +79,5 @@ Additionally, keeping all the dependencies up to date, debugging the system, and
 | Preconditions | Be part of our banking system (have access)|
 | Postconditions | The user can now navigate through the home page and create and delete accounts. |
 
-## Class model
-## Database Modeling
-
 # SQA Requirements
 ## Test Plan
